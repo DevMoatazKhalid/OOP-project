@@ -1,10 +1,13 @@
-# OOP-project
-project for university
+# 📌 Project Title: Interactive Smart Hotel Booking System
+## Video Demo:  <https://youtu.be/hnrUUqXFA8s>
+## Description:
+a simple program with a terminal interface that simulate a hotel booking system 
+## The Files Of The Source Code:
+1. main.py
+2. classes.py
 
-##📌 Project Title: Interactive Smart Hotel Booking System
-##📝 Feature List:
-1.View a list of available hotel offerings (both overnight rooms and extra hotel services).
-2.Choose an offering and add it to a "Customer Reservation" by typing its ID or name.
-3.View the current items on the reservation and their base nightly rates or fees.
-4.Print Final Folio (Bill): Calculate and display the final total after applying specific hospitality taxes or service gratuities.
-5.Exit the system gracefully.
+### main.py File :
+this is the main file in the project that holds all the functions of the input and output of the terminal
+
+### classes.py File :
+  it has all the helper classes that is used to make hotel rooms and services objects
