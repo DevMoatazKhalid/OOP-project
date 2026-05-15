@@ -22,6 +22,6 @@ this is the main file in the project that you need to run it to run the program 
 7. the ability to exit the program
 
 # How to Run:
-  1.Download the main.py and classes.py files
-  2.put the files in the same folder
-  3.run the main.py file
+  1. Download the main.py and classes.py files
+  2. put the files in the same folder
+  3. run the main.py file
